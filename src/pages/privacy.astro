@@ -1,0 +1,121 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro'
+
+const effectiveDate = 'SET BEFORE MERGE'
+---
+
+<BaseLayout
+  title="Privacy Policy | Certivue"
+  description="How Certivue collects, uses, shares and protects personal information."
+  canonical="https://certivue.com/privacy"
+>
+  <main class="policy">
+    <h1>Privacy Policy</h1>
+    <p>Effective date: {effectiveDate}</p>
+
+    <h2>Who we are and what this covers</h2>
+    <p>This Privacy Policy explains how Essex Collective LLC, doing business as Certivue ("Certivue," "we," "us"), handles personal information. It covers certivue.com, the Certivue application at app.certivue.com, and our emails and newsletter.</p>
+
+    <h2>Information we collect</h2>
+    <ul>
+      <li><strong>Demo requests:</strong> your email address and the time you sent the request.</li>
+      <li><strong>Contact messages:</strong> your name, email address, message and the time you sent it.</li>
+      <li><strong>Newsletter:</strong> your email address if you subscribe. Our newsletter provider may record whether an email was opened or a link was clicked.</li>
+      <li><strong>Technical information:</strong> our hosting providers automatically process details such as IP address, browser type, pages requested and time of the request, to deliver and protect our sites.</li>
+    </ul>
+    <p>Please do not send patient information through our website forms.</p>
+
+    <h2>Information in the Certivue application</h2>
+    <p>Hospitals and other organizations use Certivue to manage staff competencies, certifications and training. The application holds information such as staff names, work email addresses, job roles, assessment results, certifications, training records and uploaded documents.</p>
+    <p>The organization decides what is entered and how it is used. We process that information on its behalf and under our agreement with it. If your employer uses Certivue, please send requests about your records to your employer. We will help it respond.</p>
+
+    <h2>How we use information</h2>
+    <ul>
+      <li>To answer your questions and arrange demos</li>
+      <li>To provide, support and secure our website and application</li>
+      <li>To send service messages, and the newsletter if you subscribe</li>
+      <li>To meet legal obligations and protect our rights and users</li>
+    </ul>
+
+    <h2>Cookies and tracking</h2>
+    <p>We do not use advertising cookies, tracking pixels, session recording or website analytics scripts on certivue.com or in the Certivue application.</p>
+    <p>The application stores information in your browser that it needs to keep you signed in and remember your settings. Our hosting provider may set cookies that are strictly necessary for security.</p>
+    <p>Because we do not track you across other websites, our sites work the same way whether or not your browser sends a Do Not Track or Global Privacy Control signal. If we ever add optional analytics or advertising tools, we will update this policy first and keep those tools off unless you agree to them.</p>
+
+    <h2>How we share information</h2>
+    <p>We do not sell personal information, and we do not share it for targeted advertising. We share it only with:</p>
+    <ul>
+      <li><strong>Service providers</strong> that run our services: Cloudflare (website hosting and security), Supabase (database, file storage and sign-in), Resend (email delivery), beehiiv (newsletter) and our business email provider</li>
+      <li><strong>Your organization</strong>, if you use Certivue through your employer</li>
+      <li><strong>Authorities or others</strong>, when the law requires it or when needed to protect rights, safety or security</li>
+      <li><strong>A successor business</strong>, if Certivue is involved in a merger, sale or transfer, subject to this policy</li>
+    </ul>
+
+    <h2>Where information is stored and how long we keep it</h2>
+    <p>Our main database is hosted in the United States. We delete website form submissions within 24 months of our last contact with you, unless we need them for a customer relationship or a legal obligation. We keep newsletter addresses until you unsubscribe. We keep application records for as long as our agreement with your organization requires.</p>
+
+    <h2>Security</h2>
+    <p>We use safeguards designed to protect personal information, including encrypted connections and access controls that limit records to authorized users. No system is completely secure, and we cannot guarantee absolute security.</p>
+
+    <h2>Your choices and rights</h2>
+    <p>Wherever you live, you may ask us to give you a copy of the personal information we hold about you, correct it or delete it. Email <a href="mailto:admin@certivue.com">admin@certivue.com</a>. We may need to verify your identity, and we will respond within 45 days. We will not treat you differently for making a request.</p>
+    <p>Some information may be exempt, such as records we must keep by law. You can unsubscribe from the newsletter using the link in any issue.</p>
+
+    <h2>Children</h2>
+    <p>Our services are for workplace use and are not directed to children under 13. We do not knowingly collect their personal information. If you believe a child has sent us information, contact us and we will delete it.</p>
+
+    <h2>Changes to this policy</h2>
+    <p>We will post any changes on this page and update the effective date. If a change is significant, we will give more prominent notice before it takes effect.</p>
+
+    <h2>Contact us</h2>
+    <p>Essex Collective LLC d/b/a Certivue<br /><a href="mailto:admin@certivue.com">admin@certivue.com</a></p>
+  </main>
+</BaseLayout>
+
+<style>
+  .policy {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 120px 16px 80px;
+    overflow-wrap: break-word;
+  }
+  .policy h1 {
+    color: #fff;
+    font-size: clamp(32px, 6vw, 48px);
+    font-weight: 500;
+    letter-spacing: -1px;
+    line-height: 1.15;
+    margin: 0 0 16px;
+  }
+  .policy h2 {
+    color: #fff;
+    font-size: 22px;
+    font-weight: 500;
+    line-height: 1.3;
+    margin: 40px 0 12px;
+  }
+  .policy p,
+  .policy li {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 16px;
+    line-height: 1.65;
+  }
+  .policy p {
+    margin: 0 0 14px;
+  }
+  .policy ul {
+    margin: 0 0 14px;
+    padding-left: 22px;
+  }
+  .policy li {
+    margin-bottom: 8px;
+  }
+  .policy strong {
+    color: #fff;
+    font-weight: 500;
+  }
+  .policy a {
+    color: #22d3c8;
+    text-decoration: underline;
+  }
+</style>
