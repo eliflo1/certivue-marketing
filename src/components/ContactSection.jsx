@@ -109,6 +109,10 @@ export default function ContactSection() {
           >
             {loading ? 'Sending…' : 'Send message'}
           </button>
+          <p style={{ color: 'rgba(255,255,255,0.6)', fontSize: 13, lineHeight: 1.5, margin: 0 }}>
+            We'll use your details to respond to your message. Please don't include patient information. See our{' '}
+            <a href="/privacy" style={{ color: '#22d3c8', textDecoration: 'underline' }}>Privacy Policy</a>.
+          </p>
           {error && <p style={{ color: '#f87171', fontSize: 14, margin: 0 }}>{error}</p>}
         </form>
       )}

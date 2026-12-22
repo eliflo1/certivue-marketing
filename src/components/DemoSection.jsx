@@ -90,6 +90,12 @@ export default function DemoSection() {
           </button>
         </form>
       )}
+      {!submitted && (
+        <p style={{ color: 'rgba(255,255,255,0.6)', fontSize: 13, lineHeight: 1.5, margin: '16px 0 0' }}>
+          We'll use your email to respond to your request. See our{' '}
+          <a href="/privacy" style={{ color: '#22d3c8', textDecoration: 'underline' }}>Privacy Policy</a>.
+        </p>
+      )}
       {error && <p style={{ color: '#f87171', marginTop: 12, fontSize: 14 }}>{error}</p>}
     </div>
   )
