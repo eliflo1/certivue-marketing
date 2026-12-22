@@ -31,6 +31,7 @@ export default function DemoSection() {
   return (
     <div
       id="demo"
+      className="form-card"
       style={{
         background: '#161820',
         border: '0.5px solid rgba(34,211,200,0.2)',

@@ -117,3 +117,43 @@ code {
   padding: 4px 8px;
   background: var(--code-bg);
 }
+
+/* Phone layout. !important is needed because these elements use inline styles. */
+@media (max-width: 640px) {
+  .site-nav {
+    padding: 0 16px !important;
+  }
+  .nav-actions a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 40px;
+    box-sizing: border-box;
+    padding: 8px 12px !important;
+    font-size: 13px !important;
+  }
+  .stats-strip {
+    margin: 0 16px 48px !important;
+  }
+  .stats-strip > div {
+    padding: 20px 6px !important;
+  }
+  .features-section {
+    padding: 0 16px 64px !important;
+  }
+  .form-card {
+    margin-left: 16px !important;
+    margin-right: 16px !important;
+    padding: 32px 20px !important;
+  }
+  .site-footer {
+    padding: 32px 16px !important;
+  }
+}
+
+/* Very narrow phones: keep the logo and hide the word next to it. */
+@media (max-width: 360px) {
+  .site-nav > a > span {
+    display: none;
+  }
+}

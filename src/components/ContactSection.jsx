@@ -45,6 +45,7 @@ export default function ContactSection() {
   return (
     <div
       id="contact"
+      className="form-card"
       style={{
         background: '#161820',
         border: '0.5px solid rgba(255,255,255,0.07)',
